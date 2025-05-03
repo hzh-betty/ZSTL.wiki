@@ -1,4 +1,3 @@
-# 一、string的具体实现思路
 在实现 `string`之前，我们要先知道`basic_string`，它是一个动态字符串模板类，支持多种字符类型（如`char`、`wchar_t`），而 `string`就是`basic_string<char>`的一个别名。
 
 ## 1. char_traits 的实现
