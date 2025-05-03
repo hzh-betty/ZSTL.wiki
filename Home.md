@@ -1,4 +1,8 @@
-## 1. Container
+## 1. 容器-Container
 ### 1.1 [string的实现思路](https://github.com/hzh-betty/ZSTL/wiki/string%E5%AE%9E%E7%8E%B0%E7%9A%84%E5%85%B7%E4%BD%93%E6%80%9D%E8%B7%AF)
 
-## 2.  Adapter
+## 2. 配置器-Allocator
+## 3. 迭代器-Iterator
+## 4. 算法-Algorithm
+## 5. 适配器-Adapter
+## 6. 函数对象-Functor
