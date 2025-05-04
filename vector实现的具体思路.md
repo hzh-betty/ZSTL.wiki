@@ -1,5 +1,6 @@
+
 ## 1. vector的成员变量
-`vector`的底层其实就是我们在数据结构学习的顺序表，但是与顺序表不同的是`vector`的成员变量是三个迭代器，也可以说是三个指针。
+`vector`的底层其实就是我们在数据结构学习的顺序表，但是与顺序表不同的是`vector`的成员变量是三个迭代器，也可以说是三个指针。但是这里有一个很特殊的存在 vector<bool>，这个类型非常特殊，并不是特别好处理，所以我直接在这里禁止。
 
 下面是`vector`的成员变量：
 
@@ -7,6 +8,7 @@
 template <typename T>
 class vector
 {
+    static_assert(!std::is_same<bool, T>::value, "vector<bool> is abandoned in zstl");
 public:
     // 用原始指针模拟迭代器
     using iterator = T *;
