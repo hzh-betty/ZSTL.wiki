@@ -2,8 +2,9 @@
 1. [string的实现思路](https://github.com/hzh-betty/ZSTL/wiki/string%E5%AE%9E%E7%8E%B0%E7%9A%84%E5%85%B7%E4%BD%93%E6%80%9D%E8%B7%AF)
 2. [vector的实现思路](https://github.com/hzh-betty/ZSTL/wiki/vector%E5%AE%9E%E7%8E%B0%E7%9A%84%E5%85%B7%E4%BD%93%E6%80%9D%E8%B7%AF)
 3. [list的实现思路](https://github.com/hzh-betty/ZSTL/wiki/list%E5%AE%9E%E7%8E%B0%E7%9A%84%E5%85%B7%E4%BD%93%E6%80%9D%E8%B7%AF)
-4. [set/map的实现思路](https://github.com/hzh-betty/ZSTL/wiki/set-map%E5%AE%9E%E7%8E%B0%E7%9A%84%E5%85%B7%E4%BD%93%E6%80%9D%E8%B7%AF)
-5. [unordered_set/unordered_map的实现思路](https://github.com/hzh-betty/ZSTL/wiki/unordered_set-unordered_map%E5%AE%9E%E7%8E%B0%E7%9A%84%E5%85%B7%E4%BD%93%E6%80%9D%E8%B7%AF)
+4. [deque的实现思路](https://github.com/hzh-betty/ZSTL/wiki/deque%E5%AE%9E%E7%8E%B0%E7%9A%84%E5%85%B7%E4%BD%93%E6%80%9D%E8%B7%AF)
+5. [set/map的实现思路](https://github.com/hzh-betty/ZSTL/wiki/set-map%E5%AE%9E%E7%8E%B0%E7%9A%84%E5%85%B7%E4%BD%93%E6%80%9D%E8%B7%AF)
+6. [unordered_set/unordered_map的实现思路](https://github.com/hzh-betty/ZSTL/wiki/unordered_set-unordered_map%E5%AE%9E%E7%8E%B0%E7%9A%84%E5%85%B7%E4%BD%93%E6%80%9D%E8%B7%AF)
 
 ## 2. 配置器-Allocator
 
